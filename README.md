@@ -22,9 +22,9 @@ Aqui você encontra alguns desses projetos e o que tenho estudado.
 
 ## Tecnologias
 
-<img src="assets/stack.svg" width="144" alt="Java e MySQL" />
+<img src="assets/stack.svg" width="552" alt="Java, MySQL e Git" />
 
-Por enquanto, meus projetos estão mais voltados a Java. MySQL entrou nos meus estudos neste semestre e ainda não aparece em um projeto por aqui.
+Por enquanto, meus projetos estão mais voltados a Java. MySQL entrou nos meus estudos neste semestre e ainda não aparece em um projeto por aqui. Também uso Git para versionar meus projetos.
 
 <a id="projetos"></a>
 
@@ -42,8 +42,8 @@ Depois de terminar, refatorei o código usando orientação a objetos. Separei o
 
 ---
 
-### [Assistência técnica UCB](https://github.com/Andrey-Gabriel/assistencia-tecnica-ucb)
+### [Assistência técnica UCB](https://github.com/Andrey-Gabriel/assistencia-tecnica)
 
 **Java**
 
-[Ver código](https://github.com/Andrey-Gabriel/assistencia-tecnica-ucb)
+[Ver código](https://github.com/Andrey-Gabriel/assistencia-tecnica)
