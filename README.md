@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Andrey Gabriel | Backend" />
+  <img src="assets/banner.svg" width="100%" alt="Andrey Gabriel, estudante de Engenharia de Software. Java, backend e Git" />
 </p>
 
 <p align="center">
@@ -10,13 +10,13 @@
 
 <a id="sobre-mim"></a>
 
-## Oi, eu sou o Andrey
+## Sobre mim
 
-Sou estudante de Engenharia de Software e estou focando meus estudos em **Java e desenvolvimento backend**.
+Sou estudante de Engenharia de Software e tenho como foco **Java e desenvolvimento backend**.
 
-Tenho colocado em prática o que aprendo nos meus projetos. No Jogo da Forca, comecei pela lógica do jogo e depois voltei ao código para aplicar orientação a objetos e organizar melhor as classes.
+Aprendo construindo: aplico o que estudo em projetos práticos e depois revisito o código para melhorar sua organização. No Jogo da Forca, por exemplo, implementei primeiro a lógica do jogo e, em seguida, refatorei o código aplicando orientação a objetos.
 
-Aqui você encontra alguns desses projetos e o que tenho estudado.
+Neste perfil reúno os projetos que desenvolvi e as tecnologias que venho estudando.
 
 <a id="tecnologias"></a>
 
@@ -24,7 +24,7 @@ Aqui você encontra alguns desses projetos e o que tenho estudado.
 
 <img src="assets/stack.svg" width="552" alt="Java, MySQL e Git" />
 
-Por enquanto, meus projetos estão mais voltados a Java. MySQL entrou nos meus estudos neste semestre e ainda não aparece em um projeto por aqui. Também uso Git para versionar meus projetos.
+Java é a linguagem da maioria dos meus projetos. Estudo MySQL neste semestre, mas ainda não o apliquei em um projeto publicado aqui. Utilizo Git para o controle de versão do meu código.
 
 <a id="projetos"></a>
 
@@ -32,9 +32,9 @@ Por enquanto, meus projetos estão mais voltados a Java. MySQL entrou nos meus e
 
 ### [Jogo da Forca em Java](https://github.com/Andrey-Gabriel/Jogo-da-Forca---Java)
 
-Fiz esse jogo para praticar lógica de programação em Java. Ele roda no terminal e permite escolher entre sete categorias de palavras, com cinco vidas para tentar acertar a palavra sorteada.
+Jogo de terminal com sete categorias de palavras e cinco vidas por partida, desenvolvido para praticar lógica de programação em Java.
 
-Depois de terminar, refatorei o código usando orientação a objetos. Separei o menu, as categorias e a lógica da partida em classes com responsabilidades próprias.
+O código foi refatorado com orientação a objetos: o menu, as categorias e a lógica da partida ficam em classes com responsabilidades separadas.
 
 **Java · Orientação a objetos**
 
