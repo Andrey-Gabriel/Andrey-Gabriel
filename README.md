@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Andrey Gabriel, estudante de Engenharia de Software. Java, backend e Git" />
+  <img src="assets/banner-v2.svg" width="100%" alt="Andrey Gabriel, estudante de Engenharia de Software. Java, backend e Git" />
 </p>
 
 <p align="center">
@@ -22,7 +22,7 @@ Neste perfil reúno os projetos que desenvolvi e as tecnologias que venho estuda
 
 ## Tecnologias
 
-<img src="assets/stack.svg" width="552" alt="Java, MySQL e Git" />
+<img src="assets/stack-v2.svg" width="552" alt="Java, MySQL e Git" />
 
 Java é a linguagem da maioria dos meus projetos. Estudo MySQL neste semestre, mas ainda não o apliquei em um projeto publicado aqui. Utilizo Git para o controle de versão do meu código.
 
